@@ -1,0 +1,13 @@
+[project]
+name = "metaclean-studio"
+version = "1.0.0"
+description = "An advanced offline Windows desktop application for image metadata inspection, privacy-oriented metadata management, image processing, and C2PA content credentials verification."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "salimshohan" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short"

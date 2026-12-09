@@ -1,11 +1,12 @@
-# Core GUI & Image Processing
-PySide6>=6.7.0,<7.0.0
-Pillow>=10.4.0,<12.0.0
-piexif>=1.1.3,<2.0.0
+# Core GUI & Image Processing (tested pinned versions)
+PySide6-Essentials==6.12.1
+shiboken6==6.12.1
+pillow==13.0.0
+piexif==1.1.3
 
-# C2PA Content Credentials (optional native Python binding if available; c2patool CLI also supported)
-# c2pa-python
+# C2PA Content Credentials
+c2pa-python==0.39.1
 
 # Testing & Packaging
-pytest>=8.0.0,<10.0.0
-pyinstaller>=6.10.0,<7.0.0
+pytest==9.2.0
+pyinstaller==6.22.3

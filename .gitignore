@@ -33,6 +33,7 @@ htmlcov/
 .tox/
 
 # PyInstaller
+*.spec
 *.spec.bak
 
 # IDE & OS
